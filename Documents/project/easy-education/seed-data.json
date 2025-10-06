@@ -1,0 +1,343 @@
+{
+  "communes": [
+    {
+      "name": "الرباط",
+      "code": "RBT001",
+      "province": "الرباط سلا القنيطرة"
+    },
+    {
+      "name": "سلا",
+      "code": "SLA001", 
+      "province": "الرباط سلا القنيطرة"
+    },
+    {
+      "name": "القنيطرة",
+      "code": "KNT001",
+      "province": "الرباط سلا القنيطرة"
+    },
+    {
+      "name": "الدار البيضاء",
+      "code": "CAS001",
+      "province": "الدار البيضاء سطات"
+    },
+    {
+      "name": "المحمدية",
+      "code": "MOH001",
+      "province": "الدار البيضاء سطات"
+    }
+  ],
+  "establishments": [
+    {
+      "name": "مدرسة الأمل الابتدائية",
+      "code": "EST001",
+      "commune_name": "الرباط",
+      "type": "primary",
+      "address": "حي الرياض، الرباط"
+    },
+    {
+      "name": "ثانوية ابن سينا الإعدادية",
+      "code": "EST002",
+      "commune_name": "الرباط",
+      "type": "secondary",
+      "address": "حي أكدال، الرباط"
+    },
+    {
+      "name": "ثانوية الخوارزمي التأهيلية",
+      "code": "EST003",
+      "commune_name": "سلا",
+      "type": "high_school",
+      "address": "حي السلام، سلا"
+    },
+    {
+      "name": "مدرسة النور الابتدائية",
+      "code": "EST004",
+      "commune_name": "القنيطرة",
+      "type": "primary",
+      "address": "حي المعاريف، القنيطرة"
+    },
+    {
+      "name": "ثانوية الفارابي الإعدادية",
+      "code": "EST005",
+      "commune_name": "الدار البيضاء",
+      "type": "secondary",
+      "address": "حي المعاريف، الدار البيضاء"
+    }
+  ],
+  "users": [
+    {
+      "numero_emploi": "T001234",
+      "password": "password123",
+      "role": "teacher",
+      "first_name": "أحمد",
+      "last_name": "الحسني",
+      "email": "ahmed.hassani@education.ma",
+      "phone": "0612345678",
+      "profile": {
+        "establishment_code": "EST001",
+        "grade": "أستاذ التعليم الابتدائي",
+        "category": "الدرجة الثانية",
+        "qualification": "إجازة في التربية",
+        "specialization": "التعليم الابتدائي",
+        "hire_date": "2020-09-01"
+      }
+    },
+    {
+      "numero_emploi": "T002345",
+      "password": "password123",
+      "role": "teacher",
+      "first_name": "فاطمة",
+      "last_name": "المرابط",
+      "email": "fatima.morabit@education.ma",
+      "phone": "0623456789",
+      "profile": {
+        "establishment_code": "EST002",
+        "grade": "أستاذ التعليم الثانوي الإعدادي",
+        "category": "الدرجة الأولى",
+        "qualification": "إجازة في الرياضيات",
+        "specialization": "الرياضيات",
+        "hire_date": "2018-09-01"
+      }
+    },
+    {
+      "numero_emploi": "T003456",
+      "password": "password123",
+      "role": "teacher",
+      "first_name": "محمد",
+      "last_name": "العلوي",
+      "email": "mohamed.alaoui@education.ma",
+      "phone": "0634567890",
+      "profile": {
+        "establishment_code": "EST003",
+        "grade": "أستاذ التعليم الثانوي التأهيلي",
+        "category": "الدرجة الممتازة",
+        "qualification": "دكتوراه في الفيزياء",
+        "specialization": "الفيزياء والكيمياء",
+        "hire_date": "2015-09-01"
+      }
+    },
+    {
+      "numero_emploi": "I001234",
+      "password": "password123",
+      "role": "inspector",
+      "first_name": "عبد الرحمن",
+      "last_name": "التازي",
+      "email": "abderrahman.tazi@education.ma",
+      "phone": "0645678901",
+      "profile": {
+        "specialization": "التعليم الابتدائي",
+        "communes": ["الرباط", "سلا"]
+      }
+    },
+    {
+      "numero_emploi": "I002345",
+      "password": "password123",
+      "role": "inspector",
+      "first_name": "خديجة",
+      "last_name": "الفاسي",
+      "email": "khadija.fassi@education.ma",
+      "phone": "0656789012",
+      "profile": {
+        "specialization": "الرياضيات والعلوم",
+        "communes": ["القنيطرة", "الدار البيضاء"]
+      }
+    },
+    {
+      "numero_emploi": "D001234",
+      "password": "password123",
+      "role": "director",
+      "first_name": "يوسف",
+      "last_name": "البركاني",
+      "email": "youssef.berkani@education.ma",
+      "phone": "0667890123",
+      "profile": {
+        "establishment_code": "EST001",
+        "appointment_date": "2019-09-01"
+      }
+    },
+    {
+      "numero_emploi": "D002345",
+      "password": "password123",
+      "role": "director",
+      "first_name": "نادية",
+      "last_name": "الشرقاوي",
+      "email": "nadia.charkaoui@education.ma",
+      "phone": "0678901234",
+      "profile": {
+        "establishment_code": "EST002",
+        "appointment_date": "2021-09-01"
+      }
+    }
+  ],
+  "class_levels": [
+    {
+      "name": "المستوى الأول",
+      "code": "L1",
+      "establishment_code": "EST001",
+      "teacher_numero": "T001234",
+      "academic_year": "2024-2025"
+    },
+    {
+      "name": "المستوى الثاني",
+      "code": "L2",
+      "establishment_code": "EST001",
+      "teacher_numero": "T001234",
+      "academic_year": "2024-2025"
+    },
+    {
+      "name": "السنة الأولى إعدادي",
+      "code": "1AC",
+      "establishment_code": "EST002",
+      "teacher_numero": "T002345",
+      "academic_year": "2024-2025"
+    },
+    {
+      "name": "السنة الثانية إعدادي",
+      "code": "2AC",
+      "establishment_code": "EST002",
+      "teacher_numero": "T002345",
+      "academic_year": "2024-2025"
+    },
+    {
+      "name": "الجذع المشترك العلمي",
+      "code": "TC_SCI",
+      "establishment_code": "EST003",
+      "teacher_numero": "T003456",
+      "academic_year": "2024-2025"
+    }
+  ],
+  "students": [
+    {
+      "first_name": "سارة",
+      "last_name": "أحمد",
+      "student_number": "S001",
+      "class_level_code": "L1",
+      "birth_date": "2017-05-15",
+      "gender": "female",
+      "parent_phone": "0612345678"
+    },
+    {
+      "first_name": "محمد",
+      "last_name": "علي",
+      "student_number": "S002",
+      "class_level_code": "L1",
+      "birth_date": "2017-03-22",
+      "gender": "male",
+      "parent_phone": "0623456789"
+    },
+    {
+      "first_name": "أمينة",
+      "last_name": "حسن",
+      "student_number": "S003",
+      "class_level_code": "L2",
+      "birth_date": "2016-08-10",
+      "gender": "female",
+      "parent_phone": "0634567890"
+    },
+    {
+      "first_name": "يوسف",
+      "last_name": "محمد",
+      "student_number": "S004",
+      "class_level_code": "1AC",
+      "birth_date": "2011-12-05",
+      "gender": "male",
+      "parent_phone": "0645678901"
+    },
+    {
+      "first_name": "فاطمة",
+      "last_name": "عبدالله",
+      "student_number": "S005",
+      "class_level_code": "2AC",
+      "birth_date": "2010-09-18",
+      "gender": "female",
+      "parent_phone": "0656789012"
+    },
+    {
+      "first_name": "حسام",
+      "last_name": "إبراهيم",
+      "student_number": "S006",
+      "class_level_code": "TC_SCI",
+      "birth_date": "2007-11-30",
+      "gender": "male",
+      "parent_phone": "0667890123"
+    }
+  ],
+  "sample_documents": [
+    {
+      "teacher_numero": "T001234",
+      "title": "الكاهية اليومية - أكتوبر 2024",
+      "type": "cahier_journal",
+      "description": "الكاهية اليومية لشهر أكتوبر",
+      "academic_year": "2024-2025"
+    },
+    {
+      "teacher_numero": "T001234",
+      "title": "البرنامج الأسبوعي",
+      "type": "cahier_pedagogique",
+      "description": "البرنامج الأسبوعي للمستوى الأول",
+      "academic_year": "2024-2025"
+    },
+    {
+      "teacher_numero": "T002345",
+      "title": "كاهية النقط - الفصل الأول",
+      "type": "cahier_notes",
+      "description": "نقط التلاميذ للفصل الأول",
+      "academic_year": "2024-2025"
+    }
+  ],
+  "sample_journal_entries": [
+    {
+      "teacher_numero": "T001234",
+      "class_level_code": "L1",
+      "date": "2024-10-06",
+      "start_time": "08:00",
+      "duration": 60,
+      "subject": "اللغة العربية",
+      "pedagogical_objective": "تعلم الحروف الأبجدية",
+      "content": "درس الحروف من أ إلى ج",
+      "remarks": "التلاميذ متفاعلون"
+    },
+    {
+      "teacher_numero": "T002345",
+      "class_level_code": "1AC",
+      "date": "2024-10-06",
+      "start_time": "10:00",
+      "duration": 55,
+      "subject": "الرياضيات",
+      "pedagogical_objective": "حل المعادلات البسيطة",
+      "content": "المعادلات من الدرجة الأولى",
+      "remarks": "يحتاج بعض التلاميذ لمراجعة إضافية"
+    }
+  ],
+  "sample_grades": [
+    {
+      "student_number": "S001",
+      "teacher_numero": "T001234",
+      "subject": "اللغة العربية",
+      "trimester": "trim1",
+      "homework_grade": 16.5,
+      "test_grade": 15.0,
+      "exam_grade": 17.0,
+      "academic_year": "2024-2025"
+    },
+    {
+      "student_number": "S002",
+      "teacher_numero": "T001234",
+      "subject": "اللغة العربية",
+      "trimester": "trim1",
+      "homework_grade": 14.0,
+      "test_grade": 13.5,
+      "exam_grade": 15.5,
+      "academic_year": "2024-2025"
+    },
+    {
+      "student_number": "S004",
+      "teacher_numero": "T002345",
+      "subject": "الرياضيات",
+      "trimester": "trim1",
+      "homework_grade": 18.0,
+      "test_grade": 17.5,
+      "exam_grade": 19.0,
+      "academic_year": "2024-2025"
+    }
+  ]
+}
