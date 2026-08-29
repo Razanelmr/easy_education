@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1782821873923,
+      "tag": "0000_magical_lilith",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1782822141764,
+      "tag": "0001_red_azazel",
+      "breakpoints": true
+    }
+  ]
+}

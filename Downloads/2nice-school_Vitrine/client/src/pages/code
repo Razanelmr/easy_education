@@ -1,0 +1,228 @@
+
+
+      {/* TESTIMONIALS CAROUSEL SECTION */}
+<section className="py-20 bg-gradient-to-b from-white via-red-50/30 to-white">
+  <div className="container mx-auto px-4">
+    
+    {/* Title with animation */}
+    <h2 className="text-4xl font-bold text-center text-gray-900 mb-16 animate-fade-in">
+      {t("testimonials.title")}
+    </h2>
+
+    <div className="max-w-4xl mx-auto relative">
+
+      {/* Floating glow background */}
+      <div className="absolute inset-0 blur-3xl opacity-20 bg-red-200 rounded-full animate-pulse"></div>
+
+      {/* Carousel */}
+      <div className="overflow-hidden relative rounded-2xl">
+
+        <div
+          className="flex transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)]"
+          style={{ transform: `translateX(-${testimonialIndex * 100}%)` }}
+        >
+          {testimonials.map((testimonial, idx) => (
+            <div key={idx} className="w-full flex-shrink-0 px-4">
+
+              <Card
+                className="p-8 md:p-12 text-center 
+                bg-white/80 backdrop-blur-md 
+                border border-red-100 
+                shadow-xl 
+                hover:scale-[1.02] 
+                transition-all duration-500 
+                rounded-2xl"
+              >
+
+                {/* Stars with bounce animation */}
+                <div className="flex justify-center gap-1 mb-6">
+                  {[1, 2, 3, 4, 5].map((star, i) => (
+                    <Star
+                      key={star}
+                      className="h-6 w-6 fill-yellow-400 text-yellow-400 animate-bounce"
+                      style={{ animationDelay: `${i * 100}ms` }}
+                    />
+                  ))}
+                </div>
+
+                {/* Quote */}
+                <p className="text-lg md:text-xl text-gray-700 mb-8 italic leading-relaxed relative">
+                  <span className="text-red-400 text-3xl absolute -top-4 -left-2">“</span>
+                  {testimonial.text}
+                  <span className="text-red-400 text-3xl absolute -bottom-4 -right-2">”</span>
+                </p>
+
+                {/* Footer */}
+                <div className="border-t pt-6">
+                  <p className="font-bold text-gray-900 text-lg hover:text-red-600 transition-colors">
+                    {testimonial.name}
+                  </p>
+                  <p className="text-red-600 font-medium animate-pulse">
+                    {testimonial.role}
+                  </p>
+                </div>
+
+              </Card>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Navigation buttons */}
+      <button
+        onClick={prevTestimonial}
+        className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-6 
+        bg-white shadow-xl rounded-full p-3 
+        hover:bg-red-500 hover:text-white 
+        hover:scale-110 
+        transition-all duration-300 z-10"
+        aria-label="Previous testimonial"
+      >
+        <ChevronLeft className="h-5 w-5" />
+      </button>
+
+      <button
+        onClick={nextTestimonial}
+        className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-6 
+        bg-white shadow-xl rounded-full p-3 
+        hover:bg-red-500 hover:text-white 
+        hover:scale-110 
+        transition-all duration-300 z-10"
+        aria-label="Next testimonial"
+      >
+        <ChevronRight className="h-5 w-5" />
+      </button>
+
+      {/* Dots */}
+      <div className="flex justify-center gap-2 mt-10">
+        {testimonials.map((_, idx) => (
+          <button
+            key={idx}
+            onClick={() => setTestimonialIndex(idx)}
+            className={`transition-all duration-300 rounded-full ${
+              idx === testimonialIndex
+                ? "bg-red-600 w-10 h-3"
+                : "bg-gray-300 w-3 h-3 hover:bg-red-300"
+            }`}
+            aria-label={`Go to testimonial ${idx + 1}`}
+          />
+        ))}
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+      {/* ============================================================================
+          CONTACT FORM SECTION
+          ============================================================================ */}
+      <section className="py-20 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <h2 className="text-4xl font-bold text-center text-gray-900 mb-4">
+            {t("contact.form_title")}
+          </h2>
+          <p className="text-center text-gray-600 mb-12 max-w-xl mx-auto">
+            Remplissez le formulaire ci-dessous et nous vous contacterons dans les plus brefs délais.
+          </p>
+
+          <div className="max-w-2xl mx-auto">
+            <Card className="p-8 shadow-lg">
+              <form onSubmit={handleFormSubmit} className="space-y-6">
+                <div className="grid md:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-2">
+                      {t("contact.first_name")}
+                    </label>
+                    <Input
+                      type="text"
+                      name="firstName"
+                      value={formData.firstName}
+                      onChange={handleFormChange}
+                      required
+                      className="focus:ring-red-500 focus:border-red-500"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-2">
+                      {t("contact.last_name")}
+                    </label>
+                    <Input
+                      type="text"
+                      name="lastName"
+                      value={formData.lastName}
+                      onChange={handleFormChange}
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div className="grid md:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-2">
+                      {t("contact.email")}
+                    </label>
+                    <Input
+                      type="email"
+                      name="email"
+                      value={formData.email}
+                      onChange={handleFormChange}
+                      required
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-2">
+                      {t("contact.phone")}
+                    </label>
+                    <Input
+                      type="tel"
+                      name="phone"
+                      value={formData.phone}
+                      onChange={handleFormChange}
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">
+                    {t("contact.service_type")}
+                  </label>
+                  <Select value={formData.serviceType} onValueChange={handleServiceTypeChange}>
+                    <SelectTrigger>
+                      <SelectValue placeholder={t("contact.select_service") || "Sélectionnez un service"} />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="tutoring">{t("services.tutoring")}</SelectItem>
+                      <SelectItem value="training">{t("services.training")}</SelectItem>
+                      <SelectItem value="workshop">{t("services.workshops")}</SelectItem>
+                      <SelectItem value="general">{t("contact.general_inquiry") || "Renseignement général"}</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+
+                <div>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">
+                    {t("contact.message")}
+                  </label>
+                  <Textarea
+                    name="message"
+                    value={formData.message}
+                    onChange={handleFormChange}
+                    rows={4}
+                    placeholder="Votre message..."
+                  />
+                </div>
+
+                <Button
+                  type="submit"
+                  disabled={contactMutation.isPending}
+                  className="w-full bg-red-600 hover:bg-red-700 text-white py-6 text-lg shadow-md hover:shadow-lg transition-all duration-300"
+                >
+                  {contactMutation.isPending ? "Envoi en cours..." : t("contact.send")}
+                </Button>
+              </form>
+            </Card>
+          </div>
+        </div>
+      </section>
